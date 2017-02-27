@@ -17,13 +17,13 @@
 ```kotlin
      fun selectionSort(array: Array<Int>) : Array<Int>{
         for (i in array.size-1 downTo 1) {
-            var min = i
+            var max = i
             for (j in 0..i) {
-                if (array[min] < array[j]) {
+                if (array[max] < array[j]) {
                     min = j
                 }
             }
-            swap(min, i, array)
+            swap(max, i, array)
         }
         return array
     }
@@ -36,12 +36,14 @@
 ```
 * 삽입정렬의 의사코드
 ```kotlin
- for(i in last downTo 1){
-   - A[0 ~ last] 중 가장 큰 수를 찾는다
-   - 가장 큰 수 A[max]와 A[i] 를 swap 한다
+ for(i in last downTo 1){ --> n-1 번 반복한다
+   - A[0 ~ last] 중 가장 큰 수를 찾는다 --> O(n-1 + n-2 ~ + 1) -> O(n^2)
+   - 가장 큰 수 A[max]와 A[i] 를 swap 한다 --> 상수시간
  }
-
 ```
+* 삽입정렬의 시간 복잡도
+> O(n^2)
+## 선택정렬
 
 
 
