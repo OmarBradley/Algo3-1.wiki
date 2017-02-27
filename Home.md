@@ -11,10 +11,10 @@
 * O(n) 정렬
  * 기수정렬
 
-## 삽입정렬
-* 삽입정렬의 핵심
+## 선택정렬
+* 선택정렬의 핵심
 > 남아있는 **큰 값을** 남아있는 배열 중 **마지막 인덱스**에 삽입한다
-* 삽입정렬의 소스코드
+* 선택정렬의 소스코드
 ```kotlin
      fun selectionSort(array: Array<Int>) : Array<Int>{
         for (i in array.size-1 downTo 1) {
@@ -35,20 +35,20 @@
         array[bIndex] = temp
     }
 ```
-* 삽입정렬의 의사코드
+* 선택정렬의 의사코드
 ```kotlin
  for(i in last downTo 1){ --> n-1 번 반복한다
    - A[0 ~ last] 중 가장 큰 수를 찾는다 --> O(n-1 + n-2 ~ + 1) -> O(n^2)
    - 가장 큰 수 A[max]와 A[i] 를 swap 한다 --> 상수시간
  }
 ```
-* 삽입정렬의 시간 복잡도
+* 선택정렬의 시간 복잡도
 > O(n^2)
 
-## 선택정렬
-* 선택정렬의 핵심
+## 버블정렬
+* 버블정렬의 핵심
 > **서로서로 비교**하여 큰 값을 뒤에 넣는다
-* 선택정렬의 소스코드
+* 버블정렬의 소스코드
 ```kotlin
    fun bobbleSort(array: Array<Int>): Array<Int> {
         for (i in array.size - 1 downTo 1) {
@@ -62,14 +62,14 @@
         return array
     }
 ```
-* 선택정렬의 의사코드
+* 버블정렬의 의사코드
 ```kotlin
  for(i in last downTo 1){ --> n-1 번 반복한다
    - if (A[i] > A[i+1]) --> O(n-1 + n-2 ~ + 1) -> O(n^2)
         가장 큰 수 A[max]와 A[i] 를 swap 한다 --> 상수시간
  }
 ```
-* 선택정렬의 시간 복잡도
+* 버블정렬의 시간 복잡도
 > O(n^2)
 
 ## 삽입정렬
