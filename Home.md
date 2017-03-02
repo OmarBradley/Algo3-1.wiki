@@ -15,6 +15,7 @@
 * 선택정렬의 핵심
 
 > 남아있는 **큰 값을** 남아있는 배열 중 **마지막 인덱스**에 삽입한다
+
 * 선택정렬의 소스코드
 ```kotlin
      fun selectionSort(array: Array<Int>) : Array<Int>{
@@ -50,6 +51,7 @@
 * 버블정렬의 핵심
 
 > **서로서로 비교**하여 큰 값을 뒤에 넣는다
+
 * 버블정렬의 소스코드
 ```kotlin
    fun bobbleSort(array: Array<Int>): Array<Int> {
@@ -78,6 +80,7 @@
 * 삽입정렬의 핵심
 
 > 앞에 **정렬되어있는 데이터**에 한 **숫자를 적당히 삽입**한다
+
 * 삽입정렬의 소스코드
 ```kotlin
    fun insertionSort(array: Array<Int>): Array<Int> {
