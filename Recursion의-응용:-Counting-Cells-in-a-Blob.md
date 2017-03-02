@@ -38,7 +38,7 @@
 # 코드 설명
 ```kotlin
    class CountingCell {
-
+        // 텍스트 파일로 옮기기
         val maxRow = 8
         val rowX1: Array<Cell> = arrayOf(Cell.image, Cell.background, Cell.background, Cell.background, Cell.background, Cell.background, Cell.background, Cell.image) // 한 row의 칸들이 y축을 의미함
         val rowX2: Array<Cell> = arrayOf(Cell.background, Cell.image, Cell.image, Cell.background, Cell.background, Cell.image, Cell.background, Cell.background)
